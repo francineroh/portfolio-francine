@@ -145,4 +145,30 @@ a:hover{
     padding: 15px;
     background: #FFFFFF;
     color: #702d4f;
+
+}
+
+/* 
+****** LAYOUT RESPONSIVO PARA CELULARES ******
+*/
+@media (max-width: 768px) {
+    .sobre {
+        flex-direction: column;   
+        align-items: center;      
+        text-align: center;       
+    }
+
+    .sobre .texto {
+        flex: none;               
+    }
+
+    .sobre .foto img {
+        max-width: 150px;         
+        margin-top: 20px;        
+    }
+
+    main {
+        padding: 20px;            
+        margin: 10px;             
+    }
 }
